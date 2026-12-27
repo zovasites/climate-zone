@@ -231,6 +231,7 @@ document.addEventListener("DOMContentLoaded", () => {
       e.preventDefault();
       const name = form.elements.name.value.trim();
       const phone = form.elements.phone.value.trim();
+      const location = form.elements.location ? form.elements.location.value.trim() : "";
       const appliance = applianceSelect ? applianceSelect.value : "Appliance";
       const type = serviceSelect ? serviceSelect.value : "Service";
       const notes = form.elements.notes ? form.elements.notes.value.trim() : "";
@@ -238,6 +239,7 @@ document.addEventListener("DOMContentLoaded", () => {
         `Hello! I want to enquire about ${appliance} — ${type} from Climate Zone. Please share the details.`,
         `Name: ${name}`,
         `Phone: ${phone}`,
+        location ? `Location: ${location}` : "",
         notes ? `Details: ${notes}` : ""
       ].filter(Boolean).join("\n");
       sendToWhatsApp(msg);
@@ -264,6 +266,7 @@ document.addEventListener("DOMContentLoaded", () => {
       e.preventDefault();
       const name = contactForm.elements.name.value.trim();
       const phone = contactForm.elements.phone.value.trim();
+      const location = contactForm.elements.location ? contactForm.elements.location.value.trim() : "";
       const appliance = contactForm.elements.appliance.value;
       const need = contactForm.elements.need.value;
       const message = contactForm.elements.message.value.trim();
@@ -271,6 +274,7 @@ document.addEventListener("DOMContentLoaded", () => {
         `Hello! I want to enquire about ${appliance} — ${need} from Climate Zone. Please share the details.`,
         `Name: ${name}`,
         `Phone: ${phone}`,
+        location ? `Location: ${location}` : "",
         message ? `Details: ${message}` : ""
       ].filter(Boolean).join("\n");
       sendToWhatsApp(text);
