@@ -235,16 +235,14 @@ document.addEventListener("DOMContentLoaded", () => {
       const type = serviceSelect ? serviceSelect.value : "Service";
       const notes = form.elements.notes ? form.elements.notes.value.trim() : "";
       const msg = [
-        "Hello Climate Zone,",
+        `Hello! I want to enquire about ${appliance} — ${type} from Climate Zone. Please share the details.`,
         `Name: ${name}`,
         `Phone: ${phone}`,
-        `Appliance: ${appliance}`,
-        `Need: ${type}`,
         notes ? `Details: ${notes}` : ""
       ].filter(Boolean).join("\n");
       sendToWhatsApp(msg);
       if (summaryText) {
-        summaryText.textContent = `Thank you, ${name}. WhatsApp is opening with your ${type.toLowerCase()} enquiry for ${appliance}. You can also call us directly at 63806 39029.`;
+        summaryText.textContent = `Thank you, ${name}. WhatsApp is opening with your ${type.toLowerCase()} enquiry for ${appliance}.`;
       }
       form.style.display = "none";
       if (successBox) successBox.classList.add("visible");
@@ -270,11 +268,9 @@ document.addEventListener("DOMContentLoaded", () => {
       const need = contactForm.elements.need.value;
       const message = contactForm.elements.message.value.trim();
       const text = [
-        "Hello Climate Zone,",
+        `Hello! I want to enquire about ${appliance} — ${need} from Climate Zone. Please share the details.`,
         `Name: ${name}`,
         `Phone: ${phone}`,
-        `Product: ${appliance}`,
-        `Need: ${need}`,
         message ? `Details: ${message}` : ""
       ].filter(Boolean).join("\n");
       sendToWhatsApp(text);
@@ -378,4 +374,28 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("[data-year]").forEach((el) => {
     el.textContent = new Date().getFullYear();
   });
+
+  /* 10. Floating Call & WhatsApp Icon Buttons */
+  if (!document.querySelector(".floating-actions")) {
+    const floatEnquiryMsg = encodeURIComponent(
+      "Hello! I want to enquire about appliances and services from Climate Zone. Please share the details."
+    );
+    const floatWrap = document.createElement("div");
+    floatWrap.className = "floating-actions";
+    floatWrap.setAttribute("aria-label", "Quick contact actions");
+    floatWrap.innerHTML = `
+      <a href="tel:+919597227429" class="floating-btn floating-btn-call" aria-label="Call +91 95972 27429" title="Call +91 95972 27429">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+      </a>
+      <a href="https://wa.me/${WHATSAPP_NUMBER}?text=${floatEnquiryMsg}" target="_blank" rel="noopener noreferrer" class="floating-btn floating-btn-enquiry" aria-label="WhatsApp Enquiry to +91 95972 27429" title="WhatsApp Enquiry">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          <path d="M9.6 8.9c.2-.3.5-.3.7-.1l.8 1c.1.2.1.5-.1.7l-.4.4c-.1.1-.1.3 0 .5.4.7 1.1 1.4 1.8 1.8.2.1.4.1.5 0l.4-.4c.2-.2.5-.2.7-.1l1 .8c.2.2.2.5-.1.7-.6.5-1.4.7-2.1.4a7.8 7.8 0 0 1-3.3-3.3c-.3-.7-.1-1.5.4-2.1z" fill="currentColor" stroke="none"/>
+        </svg>
+      </a>
+    `;
+    document.body.appendChild(floatWrap);
+  }
 });
