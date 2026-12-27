@@ -97,26 +97,41 @@ document.addEventListener("DOMContentLoaded", () => {
   const SERVICES_BY_APPLIANCE = {
     "Air Conditioner (AC)": [
       "Refurbished Sales",
+      "Sell Used Product (Any Condition)",
+      "Complaint Service",
+      "Changing Failure Parts",
       "Full Service (Deep Clean)",
       "Jet Pump Service",
       "General Service"
     ],
     "Washing Machine": [
       "Refurbished Sales",
+      "Sell Used Product (Any Condition)",
+      "Complaint Service",
+      "Changing Failure Parts",
       "Full Service (Deep Clean)",
       "General Service"
     ],
     "Refrigerator (Fridge)": [
       "Refurbished Sales",
+      "Sell Used Product (Any Condition)",
+      "Complaint Service",
+      "Changing Failure Parts",
       "Full Service (Deep Clean)",
       "General Service"
     ],
     "LED / Smart TV": [
       "Refurbished Sales",
+      "Sell Used Product (Any Condition)",
+      "Complaint Service",
+      "Changing Failure Parts",
       "Service"
     ],
     "RO Water Purifier": [
       "Refurbished Sales",
+      "Sell Used Product (Any Condition)",
+      "Complaint Service",
+      "Changing Failure Parts",
       "Service"
     ]
   };
@@ -125,6 +140,9 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!value) return options[0];
     if (options.includes(value)) return value;
     const lower = value.toLowerCase();
+    if (lower.includes("sell") || lower.includes("used") || lower.includes("buy")) return options.find((o) => o.toLowerCase().includes("sell used")) || options[0];
+    if (lower.includes("complaint")) return options.find((o) => o.toLowerCase().includes("complaint")) || options[0];
+    if (lower.includes("part") || lower.includes("failure")) return options.find((o) => o.toLowerCase().includes("failure parts")) || options[0];
     if (lower.includes("refurbished")) return options.find((o) => o.toLowerCase().includes("refurbished")) || options[0];
     if (lower.includes("jet") && options.includes("Jet Pump Service")) return "Jet Pump Service";
     if (lower.includes("general") && options.includes("General Service")) return "General Service";
@@ -282,7 +300,81 @@ document.addEventListener("DOMContentLoaded", () => {
     window.addEventListener("scroll", updateActiveNav, { passive: true });
   }
 
-  /* 8. Dynamic Footer Year */
+  /* 8. Product Gallery Lightbox */
+  const lightboxTriggers = Array.from(document.querySelectorAll("[data-lightbox-src]"));
+  if (lightboxTriggers.length) {
+    let currentIndex = 0;
+    const backdrop = document.createElement("div");
+    backdrop.className = "lightbox-backdrop";
+    backdrop.setAttribute("role", "dialog");
+    backdrop.setAttribute("aria-modal", "true");
+    backdrop.setAttribute("aria-hidden", "true");
+    backdrop.innerHTML = `
+      <button type="button" class="lightbox-close" data-lb-close aria-label="Close image preview">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      ${lightboxTriggers.length > 1 ? `
+        <button type="button" class="lightbox-nav lightbox-prev" data-lb-prev aria-label="Previous image">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <button type="button" class="lightbox-nav lightbox-next" data-lb-next aria-label="Next image">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      ` : ""}
+      <div class="lightbox-content">
+        <img src="" alt="" data-lb-img />
+        <p class="lightbox-caption" data-lb-caption></p>
+      </div>
+    `;
+    document.body.appendChild(backdrop);
+
+    const lbImg = backdrop.querySelector("[data-lb-img]");
+    const lbCaption = backdrop.querySelector("[data-lb-caption]");
+
+    const showIndex = (idx) => {
+      currentIndex = (idx + lightboxTriggers.length) % lightboxTriggers.length;
+      const el = lightboxTriggers[currentIndex];
+      lbImg.src = el.dataset.lightboxSrc;
+      lbImg.alt = el.dataset.lightboxCaption || "";
+      lbCaption.textContent = el.dataset.lightboxCaption || "";
+    };
+
+    const openLightbox = (idx) => {
+      showIndex(idx);
+      backdrop.classList.add("open");
+      backdrop.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    };
+
+    const closeLightbox = () => {
+      backdrop.classList.remove("open");
+      backdrop.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    };
+
+    lightboxTriggers.forEach((trigger, idx) => {
+      trigger.addEventListener("click", () => openLightbox(idx));
+    });
+
+    backdrop.querySelector("[data-lb-close]").addEventListener("click", closeLightbox);
+    const prevBtn = backdrop.querySelector("[data-lb-prev]");
+    const nextBtn = backdrop.querySelector("[data-lb-next]");
+    if (prevBtn) prevBtn.addEventListener("click", () => showIndex(currentIndex - 1));
+    if (nextBtn) nextBtn.addEventListener("click", () => showIndex(currentIndex + 1));
+
+    backdrop.addEventListener("click", (e) => {
+      if (e.target === backdrop) closeLightbox();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (!backdrop.classList.contains("open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft" && prevBtn) showIndex(currentIndex - 1);
+      if (e.key === "ArrowRight" && nextBtn) showIndex(currentIndex + 1);
+    });
+  }
+
+  /* 9. Dynamic Footer Year */
   document.querySelectorAll("[data-year]").forEach((el) => {
     el.textContent = new Date().getFullYear();
   });
