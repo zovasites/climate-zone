@@ -1,6 +1,6 @@
 /* ==========================================================================
    Climate Zone — Continuous Google Reviews Marquee Carousel
-   Renders the 14 unique customer reviews into any [data-reviews-marquee]
+   Renders the 50 unique customer reviews into any [data-reviews-marquee]
    container as a seamless, infinitely scrolling track (pauses on hover).
    ========================================================================== */
 
@@ -89,6 +89,222 @@
       meta: "Local Guide · 3 years ago",
       url: "https://www.google.com/maps/contrib/106699985926092558011/reviews?hl=en-IN",
       text: "Very good service provided by climate zone for our refrigerator issue.They were so professional and came on time. The service given was perfect and price was also reasonable."
+    },
+    {
+      name: "Ravi Varman",
+      meta: "9 months ago",
+      url: "https://www.google.com/maps/contrib/112859106828036280188/reviews?hl=en-IN",
+      text: "Best service best rate for all brand ac"
+    },
+    {
+      name: "poorna chandran A",
+      meta: "Local Guide · 4 years ago",
+      url: "https://www.google.com/maps/contrib/114864342219395225221/reviews?hl=en-IN",
+      text: "If you tell them, the courtesy and manner of coming and fixing the cooler at the specified time is good, And also Good quality of service, well All the best for your Patience Service Handling 👍🏻👍🏻👍🏻"
+    },
+    {
+      name: "syed kani",
+      meta: "10 months ago",
+      url: "https://www.google.com/maps/contrib/110966540247798145303/reviews?hl=en-IN",
+      text: "Neat and clean washing machine service thank you sir"
+    },
+    {
+      name: "Anbu P",
+      meta: "a year ago",
+      url: "https://www.google.com/maps/contrib/102061966817395919735/reviews?hl=en-IN",
+      text: "Recently i had bought Ac from Climate Zone , It’s been a very good service from them ."
+    },
+    {
+      name: "Sathyaraj1311 P",
+      meta: "3 years ago",
+      url: "https://www.google.com/maps/contrib/116095657336943209491/reviews?hl=en-IN",
+      text: "Good Appliances service in Erode surrounding best AC and washing machine service very punctual and professional service technician thank you for your best service sir"
+    },
+    {
+      name: "Abdul Gaffar",
+      meta: "4 years ago",
+      url: "https://www.google.com/maps/contrib/106905084320467037348/reviews?hl=en-IN",
+      text: "Blessed to have like this service center They are doing a very good job and they have more responsibilities on work such a brilliant workers"
+    },
+    {
+      name: "RAHUL",
+      meta: "2 years ago",
+      url: "https://www.google.com/maps/contrib/115288449134516652467/reviews?hl=en-IN",
+      text: "Best repair center friendly type geniune service affordable price"
+    },
+    {
+      name: "Arunraj C",
+      meta: "Local Guide · a year ago",
+      url: "https://www.google.com/maps/contrib/105609272065423617614/reviews?hl=en-IN",
+      text: "Nice service, I got my AC serived here. My AC is working as new now."
+    },
+    {
+      name: "Madhesh A",
+      meta: "3 years ago",
+      url: "https://www.google.com/maps/contrib/113155268417822564682/reviews?hl=en-IN",
+      text: "Thanks for your best AC installation and refrigeration service bro I will recommend this service for every one"
+    },
+    {
+      name: "RAJ KUMAR",
+      meta: "Local Guide · 2 years ago",
+      url: "https://www.google.com/maps/contrib/104158770631030319279/reviews?hl=en-IN",
+      text: "Best service by them, Actually it's good and professionally handled the issues!🥰🥰🥰"
+    },
+    {
+      name: "Vignesh Eswaran",
+      meta: "2 years ago",
+      url: "https://www.google.com/maps/contrib/108427267552240515258/reviews?hl=en-IN",
+      text: "Thank you for your Best AC installation service support i will recommend your service for my contact"
+    },
+    {
+      name: "Praveen KA",
+      meta: "3 years ago",
+      url: "https://www.google.com/maps/contrib/105278483364572218862/reviews?hl=en-IN",
+      text: "Best Air conditioning removing and installation service in erode thank you for your professional service work sir"
+    },
+    {
+      name: "Bikash Biswal",
+      meta: "a year ago",
+      url: "https://www.google.com/maps/contrib/108897097021226265695/reviews?hl=en-IN",
+      text: "Very well in customer responce and neat and clean work"
+    },
+    {
+      name: "Tom Tom",
+      meta: "2 years ago",
+      url: "https://www.google.com/maps/contrib/102929661407024641093/reviews?hl=en-IN",
+      text: "Thank you for your ac install thank you we will surely recommend your service Mohammed"
+    },
+    {
+      name: "Mathes Waran",
+      meta: "2 years ago",
+      url: "https://www.google.com/maps/contrib/108390610454627733760/reviews?hl=en-IN",
+      text: "AC service I will recommend climate zone for sure neat and proper installation service and polite response thank you mohammed"
+    },
+    {
+      name: "Siva Kettavan",
+      meta: "3 years ago",
+      url: "https://www.google.com/maps/contrib/103359079971499794937/reviews?hl=en-IN",
+      text: "Best AC installation and full service on time and nice technicians thank you for your service support mohammed"
+    },
+    {
+      name: "Vinothkumar Mohan",
+      meta: "Local Guide · 4 years ago",
+      url: "https://www.google.com/maps/contrib/109980781734688012511/reviews?hl=en-IN",
+      text: "Such a immense care taken by the service person. Phenomenal response. Value for money"
+    },
+    {
+      name: "m.ruthresh kumar",
+      meta: "3 years ago",
+      url: "https://www.google.com/maps/contrib/106378015578030384458/reviews?hl=en-IN",
+      text: "Good ac installation and refrigerator repair service bro I will surely recommend your services"
+    },
+    {
+      name: "senthil nathan",
+      meta: "4 years ago",
+      url: "https://www.google.com/maps/contrib/107979103812937887885/reviews?hl=en-IN",
+      text: "Very professional and scheduled.. Very important. Ontime arrival as mentioned. Highly recommended"
+    },
+    {
+      name: "Maheshwari B",
+      meta: "4 years ago",
+      url: "https://www.google.com/maps/contrib/101370118193823606819/reviews?hl=en-IN",
+      text: "Customer Service was excellent and satisfactory. Complaint was attended immediately."
+    },
+    {
+      name: "MITTA BOY",
+      meta: "2 years ago",
+      url: "https://www.google.com/maps/contrib/107165024790512008231/reviews?hl=en-IN",
+      text: "Best AC repair service at affordable price highly recommended"
+    },
+    {
+      name: "Pandi Kumar",
+      meta: "a year ago",
+      url: "https://www.google.com/maps/contrib/116937491230027814613/reviews?hl=en-IN",
+      text: "Good service center proper response"
+    },
+    {
+      name: "Eshwari",
+      meta: "3 years ago",
+      url: "https://www.google.com/maps/contrib/105543176924839501082/reviews?hl=en-IN",
+      text: "Good installation service best demo by the climate zone technician"
+    },
+    {
+      name: "Perumal Kumar",
+      meta: "3 years ago",
+      url: "https://www.google.com/maps/contrib/114868066085402508693/reviews?hl=en-IN",
+      text: "Good ac install in erode keep it up sir we support you bro"
+    },
+    {
+      name: "Ajith Ak4242",
+      meta: "3 years ago",
+      url: "https://www.google.com/maps/contrib/111725543310221489037/reviews?hl=en-IN",
+      text: "Best washing Machine service in erode area always recommend"
+    },
+    {
+      name: "Laks Laks",
+      meta: "Local Guide · 3 years ago",
+      url: "https://www.google.com/maps/contrib/112166425696359351898/reviews?hl=en-IN",
+      text: "Good ac and refrigerator service keep it up thank you for your service"
+    },
+    {
+      name: "j christoper",
+      meta: "a year ago",
+      url: "https://www.google.com/maps/contrib/114792205783667588796/reviews?hl=en-IN",
+      text: "Best ac service I will recommend this service provider"
+    },
+    {
+      name: "Vignesh Nimal",
+      meta: "3 years ago",
+      url: "https://www.google.com/maps/contrib/111780913392686427401/reviews?hl=en-IN",
+      text: "Good ac removing and fitting thank you for your service sir"
+    },
+    {
+      name: "ubayathullah s.",
+      meta: "4 years ago",
+      url: "https://www.google.com/maps/contrib/102153726989958070476/reviews?hl=en-IN",
+      text: "Good washing machine and fridge service and responsible service engineer explain every doubts keep to me growing"
+    },
+    {
+      name: "Arun S",
+      meta: "4 years ago",
+      url: "https://www.google.com/maps/contrib/118074202368887293655/reviews?hl=en-IN",
+      text: "Providing Best service in erode keep it up sir"
+    },
+    {
+      name: "Senthil Kumar",
+      meta: "2 years ago",
+      url: "https://www.google.com/maps/contrib/100579825969291473841/reviews?hl=en-IN",
+      text: "Thank you for fridge service bro keep it up"
+    },
+    {
+      name: "Moleeshraj",
+      meta: "3 years ago",
+      url: "https://www.google.com/maps/contrib/114624660648808337444/reviews?hl=en-IN",
+      text: "Best air conditioning service in erode"
+    },
+    {
+      name: "ammu",
+      meta: "6 years ago",
+      url: "https://www.google.com/maps/contrib/106347177969536680441/reviews?hl=en-IN",
+      text: "Best ac service in erode .they provide 24 hours ac service"
+    },
+    {
+      name: "Karthik R",
+      meta: "3 years ago",
+      url: "https://www.google.com/maps/contrib/110729697556151790042/reviews?hl=en-IN",
+      text: "Thank you for your ac installation and service bro"
+    },
+    {
+      name: "Vijay Priya",
+      meta: "4 years ago",
+      url: "https://www.google.com/maps/contrib/115296490321321943152/reviews?hl=en-IN",
+      text: "Best service and value for money"
+    },
+    {
+      name: "Vicky 1997",
+      meta: "3 years ago",
+      url: "https://www.google.com/maps/contrib/110181132651080121142/reviews?hl=en-IN",
+      text: "Good AC installation and service provider in erode"
     }
   ];
 

@@ -2740,7 +2740,7 @@ a.contact-item:hover {
 .reviews-track {
   display: flex;
   width: max-content;
-  animation: cz-reviews-scroll 78s linear infinite;
+  animation: cz-reviews-scroll 280s linear infinite;
   will-change: transform;
 }
 
