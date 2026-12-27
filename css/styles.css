@@ -2919,12 +2919,12 @@ a.contact-item:hover {
 }
 
 .floating-btn-call {
-  background: linear-gradient(180deg, #0f325c 0%, #09203d 100%);
-  box-shadow: 0 0 0 4px rgba(11, 44, 84, 0.22), 0 10px 22px rgba(9, 32, 61, 0.28);
+  background: linear-gradient(180deg, #ef4444 0%, #c81e1e 100%);
+  box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.22), 0 10px 22px rgba(185, 28, 28, 0.28);
 }
 
 .floating-btn-call svg {
-  color: #f6c445;
+  color: #ffffff;
 }
 
 .floating-btn-enquiry {
