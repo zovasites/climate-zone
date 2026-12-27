@@ -27,9 +27,10 @@
       <nav aria-label="Primary Navigation">
         <ul class="nav-links">
           <li><a href="#home" class="active">Home</a></li>
-          <li><a href="#about">About Us</a></li>
           <li><a href="#what-we-do">What We Do</a></li>
-          <li><a href="#products">Products</a></li>
+          <li><a href="#enquiry">Enquiry</a></li>
+          <li><a href="#products">Our Products</a></li>
+          <li><a href="#about">About Us</a></li>
           <li><a href="#contact">Contact Us</a></li>
         </ul>
       </nav>
@@ -130,54 +131,8 @@
       </div>
     </section>
 
-    <!-- 2. ABOUT US (Managing Director) -->
-    <section id="about" class="section section-mist">
-      <div class="container">
-        <div class="section-head center reveal">
-          <span class="eyebrow">About Us</span>
-          <h2>Leadership</h2>
-        </div>
-
-        <div class="md-spotlight reveal">
-          <div class="md-photo-wrap">
-            <div class="md-photo-frame">
-              <img src="assets/images/managing-director.jpg" alt="Portrait of M. Mohammed Usmaan, Managing Director of Climate Zone" />
-            </div>
-            <div class="md-name-plate">
-              <strong>M. Mohammed Usmaan</strong>
-              <span>Managing Director</span>
-            </div>
-          </div>
-
-          <div class="md-content">
-            <span class="eyebrow eyebrow-amber">Managing Director</span>
-            <h2>M. Mohammed Usmaan</h2>
-            <p class="md-role-sub">Managing Director &mdash; Climate Zone</p>
-
-            <blockquote class="md-quote">
-              “When a family buys a refurbished appliance or calls a technician into their home, they are trusting us with their hard-earned money and daily comfort. Our duty is simple: inspect thoroughly, explain honestly, price fairly, and stand behind every piece of work we deliver.”
-            </blockquote>
-
-            <p class="md-bio">
-              Under the leadership of <strong>M. Mohammed Usmaan</strong>, Climate Zone brings together disciplined quality inspection, skilled technical servicing, and attentive customer support across Air Conditioners, Washing Machines, Refrigerators, LED/Smart TVs, and RO Water Purifiers. Whether restoring a unit for its next home or rescuing a customer’s existing appliance from a breakdown, every decision starts with genuine care for what the customer actually needs.
-            </p>
-
-            <div class="md-signoff">
-              <div>
-                <strong>M. Mohammed Usmaan</strong>
-                <span>Managing Director, Climate Zone</span>
-              </div>
-              <a href="#contact" class="btn btn-teal btn-sm">
-                Connect With Our Team
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. WHAT WE DO -->
-    <section id="what-we-do" class="section">
+    <!-- 2. WHAT WE DO -->
+    <section id="what-we-do" class="section section-mist">
       <div class="container">
         <div class="section-head center reveal">
           <span class="eyebrow">What We Do</span>
@@ -366,7 +321,72 @@
       </div>
     </section>
 
-    <!-- 4. PRODUCTS -->
+    <!-- 3. ENQUIRY -->
+    <section id="enquiry" class="section">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow eyebrow-amber">Enquiry</span>
+          <h2>Quick Service &amp; Sales Enquiry</h2>
+          <p>Share your details below and open WhatsApp directly with your request ready.</p>
+        </div>
+
+        <div class="enquiry-wrap">
+          <!-- Quick WhatsApp Enquiry Form -->
+          <div class="contact-card reveal">
+            <span class="eyebrow eyebrow-amber">Quick Enquiry</span>
+            <h2>Send a Message on WhatsApp</h2>
+            <p>Fill in the details below and click send to open WhatsApp directly with your request ready.</p>
+
+            <form id="contactWhatsAppForm" class="form-grid">
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="cName">Your Name</label>
+                  <input id="cName" name="name" type="text" placeholder="Enter your name" required />
+                </div>
+                <div class="form-field">
+                  <label for="cPhone">Phone Number</label>
+                  <input id="cPhone" name="phone" type="tel" placeholder="Your mobile number" required />
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="cAppliance">Product</label>
+                  <select id="cAppliance" name="appliance">
+                    <option value="Air Conditioner (AC)">Air Conditioner (AC)</option>
+                    <option value="Washing Machine">Washing Machine</option>
+                    <option value="Refrigerator (Fridge)">Refrigerator (Fridge)</option>
+                    <option value="LED / Smart TV">LED / Smart TV</option>
+                    <option value="RO Water Purifier">RO Water Purifier</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="cNeed">Need</label>
+                  <select id="cNeed" name="need">
+                    <option value="Refurbished Sales">Refurbished Sales</option>
+                    <option value="Full Service (Deep Clean)">Full Service (Deep Clean)</option>
+                    <option value="Jet Pump Service">Jet Pump Service</option>
+                    <option value="General Service">General Service</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="cLocation">Location</label>
+                <input id="cLocation" name="location" type="text" placeholder="Enter your area / address" required />
+              </div>
+              <div class="form-field">
+                <label for="cMessage">Details (Optional)</label>
+                <textarea id="cMessage" name="message" placeholder="E.g. Split AC jet pump service, or looking for a refurbished fridge..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                Send on WhatsApp (95972 27429)
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. OUR PRODUCTS -->
     <section id="products" class="section section-mist">
       <div class="container">
         <div class="section-head center reveal">
@@ -482,8 +502,54 @@
       </div>
     </section>
 
-    <!-- 5. CONTACT US -->
-    <section id="contact" class="section">
+    <!-- 5. ABOUT US (Managing Director) -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">About Us</span>
+          <h2>Leadership</h2>
+        </div>
+
+        <div class="md-spotlight reveal">
+          <div class="md-photo-wrap">
+            <div class="md-photo-frame">
+              <img src="assets/images/managing-director.jpg" alt="Portrait of M. Mohammed Usmaan, Managing Director of Climate Zone" />
+            </div>
+            <div class="md-name-plate">
+              <strong>M. Mohammed Usmaan</strong>
+              <span>Managing Director</span>
+            </div>
+          </div>
+
+          <div class="md-content">
+            <span class="eyebrow eyebrow-amber">Managing Director</span>
+            <h2>M. Mohammed Usmaan</h2>
+            <p class="md-role-sub">Managing Director &mdash; Climate Zone</p>
+
+            <blockquote class="md-quote">
+              “When a family buys a refurbished appliance or calls a technician into their home, they are trusting us with their hard-earned money and daily comfort. Our duty is simple: inspect thoroughly, explain honestly, price fairly, and stand behind every piece of work we deliver.”
+            </blockquote>
+
+            <p class="md-bio">
+              Under the leadership of <strong>M. Mohammed Usmaan</strong>, Climate Zone brings together disciplined quality inspection, skilled technical servicing, and attentive customer support across Air Conditioners, Washing Machines, Refrigerators, LED/Smart TVs, and RO Water Purifiers. Whether restoring a unit for its next home or rescuing a customer’s existing appliance from a breakdown, every decision starts with genuine care for what the customer actually needs.
+            </p>
+
+            <div class="md-signoff">
+              <div>
+                <strong>M. Mohammed Usmaan</strong>
+                <span>Managing Director, Climate Zone</span>
+              </div>
+              <a href="#contact" class="btn btn-teal btn-sm">
+                Connect With Our Team
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT US -->
+    <section id="contact" class="section section-mist">
       <div class="container">
         <div class="section-head center reveal">
           <span class="eyebrow">Contact Us</span>
@@ -553,79 +619,27 @@
             </div>
           </div>
 
-          <!-- Right: Quick WhatsApp Form -->
-          <div class="contact-card reveal">
-            <span class="eyebrow eyebrow-amber">Quick Enquiry</span>
-            <h2>Send a Message on WhatsApp</h2>
-            <p>Fill in the details below and click send to open WhatsApp directly with your request ready.</p>
-
-            <form id="contactWhatsAppForm" class="form-grid">
-              <div class="form-row-2">
-                <div class="form-field">
-                  <label for="cName">Your Name</label>
-                  <input id="cName" name="name" type="text" placeholder="Enter your name" required />
-                </div>
-                <div class="form-field">
-                  <label for="cPhone">Phone Number</label>
-                  <input id="cPhone" name="phone" type="tel" placeholder="Your mobile number" required />
-                </div>
-              </div>
-              <div class="form-row-2">
-                <div class="form-field">
-                  <label for="cAppliance">Product</label>
-                  <select id="cAppliance" name="appliance">
-                    <option value="Air Conditioner (AC)">Air Conditioner (AC)</option>
-                    <option value="Washing Machine">Washing Machine</option>
-                    <option value="Refrigerator (Fridge)">Refrigerator (Fridge)</option>
-                    <option value="LED / Smart TV">LED / Smart TV</option>
-                    <option value="RO Water Purifier">RO Water Purifier</option>
-                  </select>
-                </div>
-                <div class="form-field">
-                  <label for="cNeed">Need</label>
-                  <select id="cNeed" name="need">
-                    <option value="Refurbished Sales">Refurbished Sales</option>
-                    <option value="Full Service (Deep Clean)">Full Service (Deep Clean)</option>
-                    <option value="Jet Pump Service">Jet Pump Service</option>
-                    <option value="General Service">General Service</option>
-                  </select>
-                </div>
-              </div>
-              <div class="form-field">
-                <label for="cLocation">Location</label>
-                <input id="cLocation" name="location" type="text" placeholder="Enter your area / address" required />
-              </div>
-              <div class="form-field">
-                <label for="cMessage">Details (Optional)</label>
-                <textarea id="cMessage" name="message" placeholder="E.g. Split AC jet pump service, or looking for a refurbished fridge..."></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width: 100%;">
-                Send on WhatsApp (95972 27429)
-              </button>
-            </form>
-          </div>
-        </div>
-
-        <!-- Location Map -->
-        <div class="map-wrap reveal">
-          <iframe
-            title="Climate Zone Location — Moolapalayam, Erode"
-            src="https://maps.google.com/maps?q=Climate+Zone+Service+Point,+Moolapalayam,+Erode+638002&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade">
-          </iframe>
-          <div class="map-bar">
-            <span><strong>Climate Zone</strong> &mdash; #214, APS Complex, Vinayagar Kovil 2nd Street, Moolapalayam, Erode - 638 002</span>
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Climate+Zone+Service+Point,+Moolapalayam,+Erode+638002" target="_blank" rel="noopener noreferrer" class="btn btn-teal btn-sm">
-              Open in Google Maps
-            </a>
+          <!-- Right: Location Map -->
+          <div class="map-wrap map-wrap-side reveal">
+            <iframe
+              title="Climate Zone Location — Moolapalayam, Erode"
+              src="https://maps.google.com/maps?q=Climate+Zone+Service+Point,+Moolapalayam,+Erode+638002&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <div class="map-bar">
+              <span><strong>Climate Zone</strong> &mdash; #214, APS Complex, Vinayagar Kovil 2nd Street, Moolapalayam, Erode - 638 002</span>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Climate+Zone+Service+Point,+Moolapalayam,+Erode+638002" target="_blank" rel="noopener noreferrer" class="btn btn-teal btn-sm">
+                Open in Google Maps
+              </a>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Customer Google Reviews Marquee -->
-    <section id="reviews" class="section section-mist reviews-section">
+    <section id="reviews" class="section reviews-section">
       <div class="container">
         <div class="section-head center reveal">
           <span class="eyebrow eyebrow-amber">Customer Reviews</span>
@@ -661,9 +675,10 @@
           <h4>Pages</h4>
           <ul class="footer-links">
             <li><a href="#home">Home</a></li>
-            <li><a href="#about">About Us</a></li>
             <li><a href="#what-we-do">What We Do</a></li>
-            <li><a href="#products">Products</a></li>
+            <li><a href="#enquiry">Enquiry</a></li>
+            <li><a href="#products">Our Products</a></li>
+            <li><a href="#about">About Us</a></li>
             <li><a href="#contact">Contact Us</a></li>
           </ul>
         </div>
